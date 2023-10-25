@@ -1,6 +1,6 @@
 _on AWS as EC2 instance using Docker_
 
-## Launch instance
+## launch instance
 
 name: **msens1**:
 
@@ -18,7 +18,7 @@ name: **msens1**:
   - **60 GB**\
     `/share` for all data, persistent and to be backed up
 
-### Allocate IP address
+### allocate IP address
 
 * [Elastic IP addresses | EC2 | us-east-1](https://us-east-1.console.aws.amazon.com/ec2/home?region=us-east-1#Addresses:) for persistent IP address
 
