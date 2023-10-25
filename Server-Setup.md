@@ -115,18 +115,21 @@ Following:
 
 ```bash
 sudo apt-get update
-sudo apt-get install docker.io -y
-sudo apt-get install docker-compose -y
+#OLD: sudo apt-get install docker.io -y
+```
+
+NEW: [[Migrate to `docker compose`]]
+
+```bash
 sudo systemctl start docker
 sudo docker run hello-world
 sudo systemctl enable docker
 docker --version
-# Docker version 24.0.5, build 24.0.5-0ubuntu1~22.04.1
+# Docker version 24.0.6, build ed223bc
 sudo usermod -a -G docker $(whoami)
 ```
 
-### run docker-compose
-
+### run docker compose
 
 - /Users/bbest/My Drive/private/[`msens_server_env-password.txt`](https://drive.google.com/open?id=17B3djETDU8SVwGvJdZ3rp7TKtX8w0cfl&usp=drive_fs)
 
