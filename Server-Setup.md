@@ -27,10 +27,6 @@ name: **msens1**:
 
 ## ssh to server
 
-Launched instance in AWS Console: Ubuntu free tier 1 CPU, 8 GB. 54.224.247.234.
-
-For now `msens.micro` VM instance:
-
 ```bash
 pem='/Users/bbest/My Drive/private/msens_key_pair.pem'
 ssh -i $pem ubuntu@msens1.marinesensitivities.org
