@@ -1,6 +1,6 @@
 _on AWS as EC2 instance_
 
-## AWS: Launch EC2 instance
+## Launch EC2 instance
 
 name: **msens1**:
 
