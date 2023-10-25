@@ -125,7 +125,7 @@ docker --version
 sudo usermod -a -G docker $(whoami)
 ```
 
-### run docker-compose to launch server
+### run docker-compose
 
 
 - /Users/bbest/My Drive/private/[`msens_server_env-password.txt`](https://drive.google.com/open?id=17B3djETDU8SVwGvJdZ3rp7TKtX8w0cfl&usp=drive_fs)
