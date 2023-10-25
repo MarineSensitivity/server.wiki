@@ -44,24 +44,6 @@ sudo hostnamectl set-hostname msens1.marinesensitivities.org
 sudo reboot
 ```
 
-## install docker
-
-Following:
-
-* [Step-by-Step Guide to Install Docker on Ubuntu in AWS | by Srija Anaparthy | Medium](https://medium.com/@srijaanaparthy/step-by-step-guide-to-install-docker-on-ubuntu-in-aws-a39746e5a63d)
-
-```bash
-sudo apt-get update
-sudo apt-get install docker.io -y
-sudo apt-get install docker-compose -y
-sudo systemctl start docker
-sudo docker run hello-world
-sudo systemctl enable docker
-docker --version
-# Docker version 24.0.5, build 24.0.5-0ubuntu1~22.04.1
-sudo usermod -a -G docker $(whoami)
-```
-
 ### mount extra volume (60 GB for `/share`)
 
 * [Make an Amazon EBS volume available for use on Linux - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html)
@@ -123,7 +105,25 @@ sudo umount /share ; df -h
 sudo mount -a      ; df -h
 ```
 
-## run docker-compose to launch server
+## install docker
+
+Following:
+
+* [Step-by-Step Guide to Install Docker on Ubuntu in AWS | by Srija Anaparthy | Medium](https://medium.com/@srijaanaparthy/step-by-step-guide-to-install-docker-on-ubuntu-in-aws-a39746e5a63d)
+
+```bash
+sudo apt-get update
+sudo apt-get install docker.io -y
+sudo apt-get install docker-compose -y
+sudo systemctl start docker
+sudo docker run hello-world
+sudo systemctl enable docker
+docker --version
+# Docker version 24.0.5, build 24.0.5-0ubuntu1~22.04.1
+sudo usermod -a -G docker $(whoami)
+```
+
+### run docker-compose to launch server
 
 
 - /Users/bbest/My Drive/private/[`msens_server_env-password.txt`](https://drive.google.com/open?id=17B3djETDU8SVwGvJdZ3rp7TKtX8w0cfl&usp=drive_fs)
