@@ -1,6 +1,6 @@
-_on AWS as EC2 instance_
+_on AWS as EC2 instance using Docker_
 
-## Launch EC2 instance
+## Launch instance
 
 name: **msens1**:
 
