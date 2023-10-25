@@ -27,4 +27,22 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 
 docker --version
 # Docker version 24.0.6, build ed223bc
+
+sudo systemctl start docker
+sudo systemctl enable docker
+
+docker compose version
+# Docker Compose version v2.21.0
+docker-compose version
+# docker-compose version 1.29.2, build unknown
+# docker-py version: 5.0.3
+# CPython version: 3.10.12
+# OpenSSL version: OpenSSL 3.0.2 15 Mar 2022
+
+sudo apt-get remove docker-compose-plugin
+```
+
+```bash
+cd ~/server
+docker compose up -d
 ```
