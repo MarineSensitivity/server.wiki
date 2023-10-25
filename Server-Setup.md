@@ -143,9 +143,3 @@ echo 'PASSWORD=******' > .env
 sudo docker-compose up -d
 ```
 
-Doh! too big for free tier:
-
-```
- no space left on device
- ```
-
