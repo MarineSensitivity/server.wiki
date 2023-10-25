@@ -5,6 +5,9 @@ _`docker compose` v2 vs `docker-compose` V1_
 * [Install Docker Engine on Ubuntu | Docker Docs](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository)
 
 ```bash
+docker --version
+# Docker version 24.0.5, build 24.0.5-0ubuntu1~22.04.1
+
 # Add Docker's official GPG key:
 sudo apt-get update
 sudo apt-get install ca-certificates curl gnupg
@@ -18,4 +21,10 @@ echo \
   "$(. /etc/os-release && echo "$VERSION_CODENAME")" stable" | \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
+
+# install the latest version
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+docker --version
+# Docker version 24.0.6, build ed223bc
 ```
