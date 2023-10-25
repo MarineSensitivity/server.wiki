@@ -44,7 +44,9 @@ sudo hostnamectl set-hostname msens1.marinesensitivities.org
 sudo reboot
 ```
 
-### mount extra volume (60 GB for `/share`)
+### mount volume
+
+The extra volume (60 GB for `/share`) was added during EC2 launch instance wizard, but needs to be mounted before available for use.
 
 * [Make an Amazon EBS volume available for use on Linux - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html)
 
