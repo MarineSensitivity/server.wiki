@@ -1,3 +1,3 @@
 Welcome to the server wiki!
 
-* [[ServerSetup]] on AWS as EC2 instance
+* [[Server Setup]] on AWS as EC2 instance
