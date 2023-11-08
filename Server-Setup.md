@@ -29,7 +29,7 @@ name: **msens1**:
 
 ```bash
 pem='/Users/bbest/My Drive/private/msens_key_pair.pem'
-ssh -i $pem ubuntu@msens1.marinesensitivities.org
+ssh -i $pem ubuntu@msens1.marinesensitivity.org
 ```
 
 ### set hostname
@@ -40,7 +40,7 @@ ssh -i $pem ubuntu@msens1.marinesensitivities.org
 ```bash
 sudo vi /etc/cloud/cloud.cfg
 # preserve_hostname: true
-sudo hostnamectl set-hostname msens1.marinesensitivities.org
+sudo hostnamectl set-hostname msens1.marinesensitivity.org
 sudo reboot
 ```
 
@@ -135,10 +135,10 @@ sudo usermod -a -G docker $(whoami)
 
 ```bash
 sudo chown -R ubuntu:ubuntu /share
-mkdir -p /share/github/MarineSensitivities
-cd /share/github/MarineSensitivities
+mkdir -p /share/github/MarineSensitivity
+cd /share/github/MarineSensitivity
 # clone server repo
-git clone https://github.com/MarineSensitivities/server.git
+git clone https://github.com/MarineSensitivity/server.git
 cd server
 
 # add password, used as $PASSWORD in docker-compose.yml
