@@ -148,3 +148,9 @@ echo 'PASSWORD=******' > .env
 sudo docker-compose up -d
 ```
 
+## Backup `/share` with snapshots
+
+Per [Automate snapshot lifecycles - Amazon Elastic Compute Cloud](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/snapshot-ami-policy.html#create-snap-policy), created two policies:
+- **bkup_msens-share_daily** every 24 hrs at 09:00 UTC, max of 7
+- **bkup_msens-share_weekly** every Monday 09:00 UTC, max of 8
+
