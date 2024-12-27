@@ -62,3 +62,4 @@ df -hT
 Filesystem     Type   Size  Used Avail Use% Mounted on
 /dev/xvdb      xfs    120G   61G   60G  51% /share
 ```
+
