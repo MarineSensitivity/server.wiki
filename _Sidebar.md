@@ -4,3 +4,4 @@ Server
   - [[Update Caddyfile]]
 * Upgrades
   - [[docker compose|Migrate to docker compose]]
+  - [[Extend volume]]
