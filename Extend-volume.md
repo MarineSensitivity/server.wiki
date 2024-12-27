@@ -46,6 +46,19 @@ Filesystem     Type   Size  Used Avail Use% Mounted on
 /dev/xvdb      xfs     60G   60G  190M 100% /share
 ```
 
+Grow:
+
 ```
 sudo xfs_growfs -d /share
+```
+
+Confirm:
+
+```bash
+df -hT
+```
+
+```
+Filesystem     Type   Size  Used Avail Use% Mounted on
+/dev/xvdb      xfs    120G   61G   60G  51% /share
 ```
