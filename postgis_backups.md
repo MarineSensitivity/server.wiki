@@ -1,4 +1,6 @@
 
+## Cleanup 2025-05-26
+
 ```
 - BACKUP_KEEP_DAYS   = 7 -> 2 
 - BACKUP_KEEP_WEEKS  = 4 -> 2
