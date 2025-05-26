@@ -1,11 +1,16 @@
 
-## Cleanup 2025-05-26
+## Change docker-compose.yml
+
+- commit [0537e34](https://github.com/MarineSensitivity/server/commit/0537e3463dc719a2f71c15baf3ed2e2ef4d25349#diff-e45e45baeda1c1e73482975a664062aa56f20c03dd9d64a827aba57775bed0d3R101-R103)
+reduce postgis_backups
 
 ```
 - BACKUP_KEEP_DAYS   = 7 -> 2 
 - BACKUP_KEEP_WEEKS  = 4 -> 2
 - BACKUP_KEEP_MONTHS = 6 -> 4
 ```
+
+## Manually remove old files
 
 ```bash
 df -h
